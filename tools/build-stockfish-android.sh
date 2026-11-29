@@ -29,6 +29,9 @@ fi
 
 cd "$STOCKFISH_SRC/src"
 make net
+echo "--- Arsitektur yang didukung Makefile Stockfish (make help) ---"
+make help | grep -iE "armv8|x86-64" || true
+echo "-------------------------------------------------------------"
 
 # Match the official Stockfish Android cross-build flags.
 export LDFLAGS="${LDFLAGS:--static -Wno-unused-command-line-argument}"
@@ -48,7 +51,7 @@ build_one() {
 }
 
 build_one armv8 arm64-v8a
-build_one x86_64 x86_64
+build_one x86-64 x86_64
 
 echo "Stockfish source commit: $(git -C "$STOCKFISH_SRC" rev-parse HEAD)"
 if command -v sha256sum >/dev/null 2>&1; then
