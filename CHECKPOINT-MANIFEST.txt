@@ -1,0 +1,21 @@
+Stockfish Chess Analyzer — Checkpoint 3
+Date: 2026-11-29
+
+Scope: offline FEN analysis, training, and post-game review only.
+
+Verified in this checkpoint:
+- XML resources and manifest parse successfully (7 files).
+- Android string resource references resolve.
+- Gradle version catalog TOML parses.
+- GitHub Actions workflow YAML parses.
+- Bash build scripts pass bash -n.
+- Both engine Kotlin source files compile with kotlinc against minimal Android API stubs and the installed coroutines runtime.
+- Five smoke checks against the actual FEN validator pass.
+- Gradle 8.9 binary distribution SHA-256 matches Gradle's published checksum list.
+
+Not verified:
+- Android Gradle Sync / unit-test task / APK assembly.
+- Stockfish native Android compilation or real UCI engine run.
+- Installation or runtime on a physical Android device.
+
+No APK or native Stockfish binary is included. See BUILD-STATUS.md, TEST_REPORT.md, and PROGRESS.md.

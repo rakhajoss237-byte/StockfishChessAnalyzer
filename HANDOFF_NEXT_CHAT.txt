@@ -1,0 +1,35 @@
+LANJUTKAN PROYEK STOCKFISH CHESS ANALYZER DARI ZIP INI
+
+Baca file berikut terlebih dahulu:
+- PROGRESS.md
+- TEST_REPORT.md
+- README.md
+
+TUJUAN
+Selesaikan APK Android yang bisa dipasang dan menjalankan Stockfish asli untuk analisis posisi FEN, latihan, dan review offline. Jangan menambahkan overlay, pembacaan layar, atau pemberi langkah selama pertandingan online.
+
+STATUS CHECKPOINT INI
+- Source Android/Kotlin dan UI analisis FEN sudah ada.
+- UCI controller/manager sudah ada.
+- Build scripts lokal (PowerShell/Bash) sudah ada.
+- Workflow GitHub Actions untuk membangun binary Stockfish Android ARM64/x86_64 dan APK sudah ada.
+- Script native diperbaiki: compiler API 29, target Stockfish `armv8` dan `x86_64`.
+- Dependensi OpenCV yang belum dipakai dihapus; status UI sekarang memeriksa binary Stockfish.
+- Unit test JVM untuk validasi struktur FEN ditambahkan.
+- Belum ada binary Stockfish asli di jniLibs.
+- Belum ada APK hasil build.
+- Lingkungan sebelumnya tidak punya Android SDK, Gradle executable, atau koneksi DNS, sehingga build APK belum dapat dijalankan.
+
+URUTAN PEKERJAAN WAJIB
+1. Audit seluruh source dan konfigurasi, jangan percaya klaim pengujian yang tidak tercatat.
+2. Jalankan build Stockfish resmi untuk arm64-v8a dan x86_64 memakai Android NDK; jangan memakai binary desktop/Linux atau binary dari sumber tak dikenal.
+3. Pastikan binary adalah executable Android/Bionic yang benar, catat source commit, build flags, dan SHA-256.
+4. Lengkapi/hasilkan Gradle Wrapper resmi 8.9 dan verifikasi checksum.
+5. Jalankan Gradle Sync dan assembleDebug; perbaiki error nyata satu per satu.
+6. Uji UCI handshake dan analisis FEN awal menggunakan engine asli.
+7. Jika memungkinkan, uji APK di perangkat Android ARM64; jangan klaim pengujian perangkat jika tidak dilakukan.
+8. Sertakan sumber Stockfish, lisensi GPLv3, file NNUE terkait, dan metadata build yang sesuai dengan binary yang didistribusikan.
+9. Buat ZIP checkpoint baru dan perbarui PROGRESS.md serta TEST_REPORT.md.
+
+BATASAN
+Jangan mengklaim APK berhasil dibuat sebelum file APK benar-benar ada dan lolos pemeriksaan. Jika lingkungan tidak bisa membangun APK, jelaskan hambatannya dan berikan langkah paling singkat yang bisa dijalankan pengguna.
