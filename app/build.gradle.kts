@@ -25,7 +25,8 @@ android {
 
     signingConfigs {
         create("release") {
-            val ksPath = System.getenv("RELEASE_KEYSTORE_PATH")
+            // Secret GitHub yang belum dibuat masuk sebagai string kosong, jadi kosong = tidak diset.
+            val ksPath = System.getenv("RELEASE_KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
             if (ksPath != null && file(ksPath).isFile) {
                 storeFile = file(ksPath)
                 storePassword = System.getenv("RELEASE_KEYSTORE_PASSWORD")
@@ -43,7 +44,8 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             // Kalau keystore release tidak diset, pakai debug key (hanya untuk uji lokal, bukan distribusi).
-            signingConfig = if (System.getenv("RELEASE_KEYSTORE_PATH") != null)
+            val releaseKeystore = System.getenv("RELEASE_KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
+            signingConfig = if (releaseKeystore != null && file(releaseKeystore).isFile)
                 signingConfigs.getByName("release") else signingConfigs.getByName("debug")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
