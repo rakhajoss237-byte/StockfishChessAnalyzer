@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stockfish Chess Analyzer</string>
+    <string name="main_subtitle">Analisis, latihan, dan review catur secara offline</string>
+
+    <string name="section_system">Status sistem</string>
+    <string name="label_app_version">Versi aplikasi</string>
+    <string name="label_android">Android</string>
+    <string name="label_abi">ABI perangkat</string>
+    <string name="label_engine">Stockfish engine</string>
+
+    <string name="value_ok">Siap</string>
+    <string name="value_failed">Gagal dimuat</string>
+
+
+    <string name="usage_notice">Aplikasi ini hanya untuk analisis posisi, latihan, dan review game. Jangan dipakai untuk mendapatkan bantuan langkah saat pertandingan yang sedang berlangsung.</string>
+    <string name="section_analysis">Analisis posisi (FEN)</string>
+    <string name="btn_analyze">Analisis posisi</string>
+    <string name="btn_stop">Hentikan analisis</string>
+    <string name="engine_missing">Belum tersedia</string>
+    <string name="result_placeholder">Hasil analisis akan muncul di sini. Binary Stockfish perlu ditambahkan sesuai README.</string>
+</resources>

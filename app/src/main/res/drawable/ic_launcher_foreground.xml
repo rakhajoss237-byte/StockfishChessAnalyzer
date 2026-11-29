@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bidak kuda sederhana, warna neon blue -->
+    <path
+        android:fillColor="#00B7FF"
+        android:pathData="M38,78 L70,78 L70,70 L38,70 Z" />
+    <path
+        android:fillColor="#00B7FF"
+        android:pathData="M42,68 C42,56 48,50 52,44 C48,44 44,46 40,50 L36,46 C42,38 50,32 60,32 C68,32 72,40 72,48 C72,58 70,62 68,68 Z" />
+    <path
+        android:fillColor="#05080F"
+        android:pathData="M58,40 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Latar -->
+    <color name="bg_black">#FF05080F</color>
+    <color name="surface_dark">#FF0B1220</color>
+    <color name="surface_raised">#FF111C30</color>
+    <color name="surface_glass">#CC0B1220</color>
+
+    <!-- Aksen neon blue -->
+    <color name="neon_blue">#FF00B7FF</color>
+    <color name="neon_blue_dim">#FF0A5C85</color>
+    <color name="neon_blue_container">#FF00324A</color>
+
+    <!-- Teks -->
+    <color name="text_primary">#FFE6F4FF</color>
+    <color name="text_secondary">#FF8BA3BA</color>
+
+    <!-- Status -->
+    <color name="ok_green">#FF3DDC84</color>
+    <color name="warn_yellow">#FFFFD54A</color>
+    <color name="error_red">#FFFF5C6C</color>
+    <color name="arrow_gray">#FF8A97A6</color>
+
+    <color name="ic_launcher_background">#FF05080F</color>
+</resources>
