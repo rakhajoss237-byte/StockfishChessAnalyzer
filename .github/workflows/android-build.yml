@@ -84,8 +84,8 @@ jobs:
             -x './.git/*' './.gradle/*' './build/*' './app/build/*' './.github/*'
           cp .github/workflows/android-build.yml build/handoff/ANDROID-BUILD-WORKFLOW.yml
           git -C "$RUNNER_TEMP/Stockfish" archive --format=zip --output="$GITHUB_WORKSPACE/build/handoff/Stockfish-source-${STOCKFISH_COMMIT}.zip" HEAD
-          find "$RUNNER_TEMP/Stockfish" -maxdepth 2 -iname 'copying*' -exec cp {} build/handoff/ +
-          find "$RUNNER_TEMP/Stockfish/src" -maxdepth 1 -name '*.nnue' -exec cp {} build/handoff/ +
+          find "$RUNNER_TEMP/Stockfish" -maxdepth 2 -iname 'copying*' -exec cp -t build/handoff/ {} +
+          find "$RUNNER_TEMP/Stockfish/src" -maxdepth 1 -name '*.nnue' -exec cp -t build/handoff/ {} +
           {
             echo "Stockfish commit: $STOCKFISH_COMMIT"
             echo "Stockfish ref: ${{ inputs.stockfish_ref }}"
